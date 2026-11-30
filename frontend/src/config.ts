@@ -6,7 +6,7 @@
  *          satupun elemen yang bisa diklik / diisi / dikirim.
  * false -> website kembali normal seperti semula (hero, divisi, form, dst).
  */
-export const RECRUITMENT_CLOSED: boolean = false;
+export const RECRUITMENT_CLOSED: boolean = true;
 
 /**
  * Cara menampilkan layar penutup.
