@@ -1,6 +1,6 @@
 import fostiLogo from "../assets/fosti-swirl-only.png";
 import teamPhoto from "../assets/closed/team-2026.png";
-import thankYou from "../assets/closed/thank-you.svg";
+import ThankYouText from "./ThankYouText";
 import ClosedParticles from "./ClosedParticles";
 
 /**
@@ -52,14 +52,6 @@ export default function RecruitmentClosed() {
           style={{ animationDelay: "0ms" }}
         />
 
-        {/* --- Badge status --- */}
-        <p
-          className="closed-item closed-badge mt-5 rounded-full border border-brand-red/60 px-4 py-1.5 text-[11px] font-medium tracking-wide text-brand-red sm:text-xs"
-          style={{ animationDelay: "120ms" }}
-        >
-          Open Recruitment 2026 telah ditutup
-        </p>
-
         {/* Judul asli untuk screen reader & SEO, karena teksnya berupa gambar */}
         <h1 className="sr-only">
           Thank you for joining with us — see you in 2027. Open Recruitment
@@ -87,24 +79,11 @@ export default function RecruitmentClosed() {
           />
 
           {/* Tulisan di atas foto (desktop / tablet) */}
-          <img
-            src={thankYou}
-            alt=""
-            aria-hidden
-            draggable={false}
-            className="absolute left-1/2 top-1/2 hidden w-[92%] -translate-x-1/2 -translate-y-1/2 sm:block"
-          />
+          <ThankYouText className="absolute left-1/2 top-1/2 hidden w-[92%] -translate-x-1/2 -translate-y-1/2 sm:flex" />
         </figure>
 
         {/* Tulisan di bawah foto (mobile) */}
-        <img
-          src={thankYou}
-          alt=""
-          aria-hidden
-          draggable={false}
-          className="closed-item mt-7 w-full sm:hidden"
-          style={{ animationDelay: "320ms" }}
-        />
+        <ThankYouText className="mt-7 w-full flex sm:hidden" />
 
         {/* --- Keterangan --- */}
         <p
