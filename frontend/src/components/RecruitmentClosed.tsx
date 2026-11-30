@@ -52,14 +52,6 @@ export default function RecruitmentClosed() {
           style={{ animationDelay: "0ms" }}
         />
 
-        {/* --- Badge status --- */}
-        <p
-          className="closed-item closed-badge mt-5 rounded-full border border-brand-red/60 px-4 py-1.5 text-[11px] font-medium tracking-wide text-brand-red sm:text-xs"
-          style={{ animationDelay: "120ms" }}
-        >
-          Open Recruitment 2026 telah ditutup
-        </p>
-
         {/* Judul asli untuk screen reader & SEO, karena teksnya berupa gambar */}
         <h1 className="sr-only">
           Thank you for joining with us — see you in 2027. Open Recruitment
