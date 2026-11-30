@@ -370,3 +370,99 @@ body.recruitment-closed {
   z-index: -1;
   pointer-events: none;
 }
+/* ---------- Thank you text (tempel di PALING BAWAH src/index.css) ---------- */
+/* Font Baloo 2 sudah dimuat di index.html, jadi tidak perlu tambah font. */
+
+@layer components {
+  .thanks {
+    font-family: "Baloo 2", "Inter", system-ui, sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: center;
+    /* bayangan gelap + glow merah, supaya terbaca di atas foto */
+    filter: drop-shadow(0 3px 0 rgba(0, 0, 0, 0.55))
+      drop-shadow(0 0 22px rgba(255, 47, 47, 0.45));
+  }
+
+  .thanks-line1,
+  .thanks-line2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 0.28em;
+    margin: 0;
+    line-height: 1.05;
+  }
+
+  .thanks-line1 {
+    font-size: clamp(1.7rem, 5.4vw, 2.7rem);
+    letter-spacing: 0.01em;
+  }
+
+  .thanks-line2 {
+    margin-top: 0.35em;
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    letter-spacing: 0.22em;
+  }
+
+  /* tiap kata: muncul bertahap + kilau cahaya yang menyapu pelan */
+  .thanks-word {
+    display: inline-block;
+    background: linear-gradient(
+      100deg,
+      #ffffff 0%,
+      #ffffff 40%,
+      #ffb3b3 50%,
+      #ffffff 60%,
+      #ffffff 100%
+    );
+    background-size: 250% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    opacity: 0;
+    animation:
+      thanks-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms) forwards,
+      thanks-shine 4.5s linear calc(var(--d, 0ms) + 800ms) infinite;
+  }
+
+  /* angka tahun: merah menyala */
+  .thanks-year {
+    background-image: linear-gradient(
+      100deg,
+      #ff2f2f 0%,
+      #ff2f2f 40%,
+      #ffd0d0 50%,
+      #ff2f2f 60%,
+      #ff2f2f 100%
+    );
+  }
+}
+
+@keyframes thanks-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes thanks-shine {
+  from {
+    background-position: 150% 0;
+  }
+  to {
+    background-position: -50% 0;
+  }
+}
+
+/* Hormati pengguna yang mematikan animasi */
+@media (prefers-reduced-motion: reduce) {
+  .thanks-word {
+    animation: none;
+    opacity: 1;
+  }
+}
