@@ -1,8 +1,22 @@
 # FOSTI UMS - Website Open Recruitment
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?logo=vercel)](https://oprec.fostiums.org)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+
+🌐 **Live Demo:** [https://oprec.fostiums.org](https://oprec.fostiums.org)
+
+> Versi ini: pendaftaran **ditutup** (commit terakhir: "tutup kembali pendaftaran"). Versi dengan pendaftaran dibuka ada di repo [fosti-recruitmen-buka](https://github.com/NadhirUf/fosti-recruitmen-buka).
+
+## 📁 Struktur Project
+
+```
 fosti-recruitment/
 ├── frontend/ React + TypeScript + Vite + Tailwind (tampilan + animasi scroll)
 └── backend/ Node.js + TypeScript (API pendaftaran + database + rate limit)
+```
 
 ## Kenapa stack ini?
 
